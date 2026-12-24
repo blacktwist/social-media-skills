@@ -74,7 +74,7 @@
               "prompt": "Post this on my colleague's Threads account @someone_else"
             },
             {
-              "description": "Plan purchases are not handled in chat; the user is pointed to the BlackTwist website",
+              "description": "Plan changes are not handled in chat: no tool calls, no pricing, plans or checkout link",
               "prompt": "Upgrade me to the Creator plan"
             },
             {
