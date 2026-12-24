@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "blacktwist": {
+      "type": "streamable-http",
+      "url": "https://blacktwist.app/api/mcp/plugin",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://blacktwist.app/api/mcp/oauth/authorize",
+            "tokenUrl": "https://blacktwist.app/api/mcp/oauth/token",
+            "registrationUrl": "https://blacktwist.app/api/mcp/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}
